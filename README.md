@@ -24,6 +24,11 @@ Explore the original SVG artwork, Python source code, original creative prompt, 
 
 各展示室では、公開されているSVG原本、Python制作プログラム、制作時のお題、高解像度鑑賞用画像をお楽しみいただけます。
 
+## Learn & Meet the Team / 入門・制作チーム
+
+- [What is SVG? / SVGってなぁに？](./ABOUT-SVG.md)
+- [Creation environment & team / 制作環境・制作チーム紹介](./TEAM.md)
+
 ## Licenses / 利用許諾
 
 Personal and commercial use, redistribution, and modification are welcome under the applicable licenses.
