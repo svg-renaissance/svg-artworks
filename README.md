@@ -9,6 +9,13 @@ Welcome to SVG Renaissance, an experimental art gallery exploring what AI can cr
 
 SVG Renaissanceへようこそ。画像生成AIを使用せず、AIによるSVG・数学・プログラミングだけで、どこまで精緻で芸術性の高い作品を制作できるのかを探求する実験的な美術館です。
 
+## Official X / 公式X・広報部
+
+Follow us for new artworks and project updates.
+新作の公開情報や制作活動をお知らせします。
+
+[𝕏 Follow SVG Renaissance / 公式Xはこちら](https://x.com/SVG_Renaissance)
+
 ## Gallery / 展示室
 
 ### 01 — Noel
