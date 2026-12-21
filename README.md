@@ -1,3 +1,5 @@
+![SVG Renaissance](./svg-renaissance-header.svg)
+
 # SVG Renaissance
 
 **Art through mathematics and programming.**  
