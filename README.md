@@ -27,6 +27,15 @@ Follow us for new artworks and project updates.
 
 [Enter the gallery / 展示室へ](./01-christmas/)
 
+### 02 — Lumen Floris
+
+**Garden of Light**
+**光の花庭 — Lumen Floris —**
+
+[![Lumen Floris](./02-lumen-floris/Lumen_Floris.svg)](./02-lumen-floris/)
+
+[Enter the gallery / 展示室へ](./02-lumen-floris/)
+
 ## Explore the Process / 制作過程を楽しむ
 
 Explore the original SVG artwork, Python source code, original creative prompt, and high-resolution viewing edition in each gallery where available.
