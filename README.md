@@ -23,18 +23,18 @@ Follow us for new artworks and project updates.
 **Santa Claus and the Red-Nosed Reindeer**  
 **聖夜を駆けるサンタクロースと赤鼻のトナカイ**
 
-[![Noel](./01-christmas/Noel.svg)](./01-christmas/)
+[![Noel](./gallery/01-christmas/Noel.svg)](./gallery/01-christmas/)
 
-[Enter the gallery / 展示室へ](./01-christmas/)
+[Enter the gallery / 展示室へ](./gallery/01-christmas/)
 
 ### 02 — Lumen Floris
 
 **Garden of Light**
 **光の花庭 — Lumen Floris —**
 
-[![Lumen Floris](./02-lumen-floris/Lumen_Floris.svg)](./02-lumen-floris/)
+[![Lumen Floris](./gallery/02-lumen-floris/Lumen_Floris.svg)](./gallery/02-lumen-floris/)
 
-[Enter the gallery / 展示室へ](./02-lumen-floris/)
+[Enter the gallery / 展示室へ](./gallery/02-lumen-floris/)
 
 ## Explore the Process / 制作過程を楽しむ
 
