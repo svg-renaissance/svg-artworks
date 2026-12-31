@@ -37,7 +37,11 @@
 | raster.py、verify.py、inspect_print.py、compare.py | PNG書き出し、画像照合、比較資料の作成 |
 | validation.json と SHA256SUMS.txt | 測定値、各ファイルの検査値 |
 
-作品一式版には画像4点が入り、ソース版には完成画像4点を除いた再現用のファイルが入ります。スマートフォンでは、最初に軽量PNGを開くことをおすすめします。
+SVG作品原本と高解像度PNGはReleasesからダウンロードできます。
+
+Python制作プログラムおよび再現用ファイルは、[Kanagawa_Source.zip](./Kanagawa_Source.zip) に収録されています。
+
+スマートフォンでは、最初に[軽量PNG](./Kanagawa_X.png)を開くことをおすすめします。
 
 ## Downloads / ダウンロード
 
