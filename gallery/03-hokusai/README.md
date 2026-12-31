@@ -39,6 +39,14 @@
 
 作品一式版には画像4点が入り、ソース版には完成画像4点を除いた再現用のファイルが入ります。スマートフォンでは、最初に軽量PNGを開くことをおすすめします。
 
+## Downloads / ダウンロード
+
+- [SVG Artwork / SVG作品原本 (38.7 MB)](https://github.com/svg-renaissance/svg-artworks/releases/download/hokusai-v1.0/Kanagawa.svg)
+- [High-resolution PNG / 高解像度PNG (59.2 MB)](https://github.com/svg-renaissance/svg-artworks/releases/download/hokusai-v1.0/Kanagawa_7600.png)
+- [Python Source Code / Python制作プログラム](./Kanagawa_Source.zip)
+- [Release Page / リリースページ](https://github.com/svg-renaissance/svg-artworks/releases/tag/hokusai-v1.0)
+
+
 ## SVGの再生成
 
 ZIPを展開し、そこを作業ディレクトリにします。Python 3.12 の標準ライブラリのみで動作確認済みです。JPEGとインターネット接続は不要です。
@@ -70,10 +78,3 @@ python compare.py evidence/TFAM_03628.jpg
 ```
 
 最後の比較資料だけは、Linux の `/usr/share/fonts/opentype/noto/` にある Noto Sans CJK の Regular と Bold を使用します。SVG本体の文字はすべて曲線です。PNGだけが必要な場合は通常のSVG対応ソフトでも原本を開き、縦横比を固定して幅7,600 pxでページ全体を書き出せます。
-
-## Downloads / ダウンロード
-
-- [SVG Artwork / SVG作品原本 (38.7 MB)](https://github.com/svg-renaissance/svg-artworks/releases/download/hokusai-v1.0/Kanagawa.svg)
-- [High-resolution PNG / 高解像度PNG (59.2 MB)](https://github.com/svg-renaissance/svg-artworks/releases/download/hokusai-v1.0/Kanagawa_7600.png)
-- [Python Source Code / Python制作プログラム](./Kanagawa_Source.zip)
-- [Release Page / リリースページ](https://github.com/svg-renaissance/svg-artworks/releases/tag/hokusai-v1.0)
