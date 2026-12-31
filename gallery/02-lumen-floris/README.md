@@ -61,13 +61,13 @@ Zoom in and discover the beauty hidden within the details.
 
 ## Licenses / 利用許諾
 
-- [General license information / 総合利用案内](../LICENSE.md)
-- [Artwork — CC BY 4.0 / 作品](../LICENSE-ART.md)
-- [Source code — MIT License / 制作プログラム](../LICENSE-CODE.txt)
+- [General license information / 総合利用案内](../../LICENSE.md)
+- [Artwork — CC BY 4.0 / 作品](../../LICENSE-ART.md)
+- [Source code — MIT License / 制作プログラム](../../LICENSE-CODE.txt)
 
 ---
 
-[Return to the main gallery / 正面玄関へ戻る](../README.md)
+[Return to the main gallery / 正面玄関へ戻る](../../README.md)
 
 **SVG Renaissance**
 
