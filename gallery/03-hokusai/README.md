@@ -101,13 +101,13 @@ python compare.py evidence/TFAM_03628.jpg
 原画および参照画像の利用条件については、上記「出典と利用条件」をご確認ください。以下の利用許諾は、SVG RENAISSANCEによる再構築成果物および制作プログラムについて、当方が許諾できる権利の範囲で適用されます。
 
 For the original artwork and reference image, please refer to the source and usage terms above. The licenses below apply to the reconstruction and source code only to the extent that SVG RENAISSANCE can grant such rights.
-- [General license information / 総合利用案内](../LICENSE.md)
-- [Artwork — CC BY 4.0 / 作品](../LICENSE-ART.md)
-- [Source code — MIT License / 制作プログラム](../LICENSE-CODE.txt)
+- [General license information / 総合利用案内](../../LICENSE.md)
+- [Artwork — CC BY 4.0 / 作品](../../LICENSE-ART.md)
+- [Source code — MIT License / 制作プログラム](../../LICENSE-CODE.txt)
 
 ---
 
-[Return to the main gallery / 正面玄関へ戻る](../README.md)
+[Return to the main gallery / 正面玄関へ戻る](../../README.md)
 
 **SVG Renaissance**
 
