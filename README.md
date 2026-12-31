@@ -36,6 +36,17 @@ Follow us for new artworks and project updates.
 
 [Enter the gallery / 展示室へ](./gallery/02-lumen-floris/)
 
+---
+
+## 🌊 The Great Wave off Kanagawa
+### 葛飾北斎《富嶽三十六景 神奈川沖浪裏》
+名画再構築シリーズ No.001  
+Masterpiece Reconstruction Series No.001
+
+![The Great Wave off Kanagawa](./gallery/03-hokusai/Kanagawa_X.png)
+
+[Enter the gallery / 展示室へ](./gallery/03-hokusai/)
+
 ## Explore the Process / 制作過程を楽しむ
 
 Explore the original SVG artwork, Python source code, original creative prompt, and high-resolution viewing edition in each gallery where available.
