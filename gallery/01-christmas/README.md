@@ -37,9 +37,18 @@ Enjoy the beauty of the entire composition, then zoom in to discover its intrica
 全体の美しさと、拡大することで発見できる細部の美しさを、ぜひお楽しみください。
 
 ---
+## Licenses / 利用許諾
+
+- [General license information / 総合利用案内](../../LICENSE.md)
+- [Artwork — CC BY 4.0 / 作品](../../LICENSE-ART.md)
+- [Source code — MIT License / 制作プログラム](../../LICENSE-CODE.txt)
+
+---
+
+[Return to the main gallery / 正面玄関へ戻る](../../README.md)
 
 **SVG Renaissance**
 
 Art through mathematics and programming.
 
-Let's enjoy SVG!
+**Let's enjoy SVG!**
