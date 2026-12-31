@@ -3,10 +3,23 @@
 ## 葛飾北斎《冨嶽三十六景　神奈川沖浪裏》
 
 *The Great Wave off Kanagawa · A vector reconstruction in Python and SVG*
+![The Great Wave off Kanagawa](./Kanagawa_X.png)
+
+*SVG RENAISSANCE — Python & SVG*
 
 大波の先からこぼれる小さな白い点と、波間に遠く見える富士。この二つの白を、紙の色と藍の重なりでどこまで残せるかを試みました。東京富士美術館が所蔵する一枚の摺りに対象を絞り、黄ばんだ紙の端、空のぼかし、線の途切れを含む配布画像の見え方を追いました。
 
 画像生成AI、既存のSVG作品、第三者のベクター化データは使用していません。画像解析による色版の輪郭抽出と、座標を個別に指定した曲線、数式による顔料の重なり・繊維の描画を組み合わせました。完成SVGは外部ファイルやフォントに依存しません。
+
+## 原画との比較 / Comparison
+
+![Original and SVG Reconstruction](./Comparison.png)
+
+左：原画（東京富士美術館蔵）  
+右：SVG RENAISSANCEによる再構築
+
+Left: Original artwork  
+Right: SVG reconstruction
 
 ## 出典と利用条件
 
