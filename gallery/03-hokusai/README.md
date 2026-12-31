@@ -25,14 +25,14 @@
 
 | ファイル | 内容 |
 |---|---|
-| Kanagawa.svg | ベクター原本。viewBox は 950 × 626。40.54 MB |
-| Kanagawa_7600.png | 原本から各軸8倍で書き出した 7,600 × 5,008 px のPNG |
-| Kanagawa_X.png | 掲載・閲覧用の 1,900 × 1,252 px のPNG。5 MB未満 |
-| Comparison.png | 左に公式配布画像、右に再構築結果を置いた独立の比較資料 |
+| [Kanagawa.svg](https://github.com/svg-renaissance/svg-artworks/releases/download/hokusai-v1.0/Kanagawa.svg) | ベクター原本。viewBox は 950 × 626。40.54 MB |
+| [Kanagawa_7600.png](https://github.com/svg-renaissance/svg-artworks/releases/download/hokusai-v1.0/Kanagawa_7600.png) | 原本から各軸8倍で書き出した 7,600 × 5,008 px のPNG |
+| [Kanagawa_X.png](./Kanagawa_X.png) | 掲載・閲覧用の 1,900 × 1,252 px のPNG。5 MB未満 |
+| [Comparison.png](./Comparison.png) | 左に公式配布画像、右に再構築結果を置いた独立の比較資料 |
 | [TECHNIQUE.md](TECHNIQUE.md) | 版の構成、制作手順、試作時の修正 |
 | [EVALUATION.md](EVALUATION.md) | 部位別の照合、自己評価、再現の限界 |
 | [PROMPT.md](PROMPT.md) | 制作指示 |
-| kanagawa.py と plates.json.gz | オフラインで同じSVGを書き出すための2ファイル |
+| [kanagawa.py と plates.json.gz](./Kanagawa_Source.zip) | オフラインで同じSVGを書き出すための2ファイル |
 | rebuild.py、separate.py、tones.py | 参照JPEGから色版と微細な形状を測定する追加コード |
 | raster.py、verify.py、inspect_print.py、compare.py | PNG書き出し、画像照合、比較資料の作成 |
 | validation.json と SHA256SUMS.txt | 測定値、各ファイルの検査値 |
