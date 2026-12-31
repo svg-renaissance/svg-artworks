@@ -95,3 +95,22 @@ python compare.py evidence/TFAM_03628.jpg
 ```
 
 最後の比較資料だけは、Linux の `/usr/share/fonts/opentype/noto/` にある Noto Sans CJK の Regular と Bold を使用します。SVG本体の文字はすべて曲線です。PNGだけが必要な場合は通常のSVG対応ソフトでも原本を開き、縦横比を固定して幅7,600 pxでページ全体を書き出せます。
+
+## Licenses / 利用許諾
+
+原画および参照画像の利用条件については、上記「出典と利用条件」をご確認ください。以下の利用許諾は、SVG RENAISSANCEによる再構築成果物および制作プログラムについて、当方が許諾できる権利の範囲で適用されます。
+
+For the original artwork and reference image, please refer to the source and usage terms above. The licenses below apply to the reconstruction and source code only to the extent that SVG RENAISSANCE can grant such rights.
+- [General license information / 総合利用案内](../LICENSE.md)
+- [Artwork — CC BY 4.0 / 作品](../LICENSE-ART.md)
+- [Source code — MIT License / 制作プログラム](../LICENSE-CODE.txt)
+
+---
+
+[Return to the main gallery / 正面玄関へ戻る](../README.md)
+
+**SVG Renaissance**
+
+Art through mathematics and programming.
+
+**Let's enjoy SVG!**
