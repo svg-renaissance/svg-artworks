@@ -66,3 +66,39 @@ python3 making_of.py
 •	audit.json は制作時のファイル容量、寸法、SVG要素数、SHA-256、動画で用いた行番号を収めています。
 
 Pythonで座標と曲線、色、透明度を計算し、静止画の原本をSVGで記述しました。画像生成AI・動画生成AI、写真、第三者のSVG作品、自動トレース、SVGへの画像埋め込みは使用していません。動画はこの作品の工程画像をPythonで編集し、FFmpegで符号化しました。
+
+## Downloads / ダウンロード
+
+- [SVG Artwork / SVG作品原本](./Earth_2027.svg)
+- [Preview PNG / 閲覧用PNG](./Earth_2027_SNS.png)
+- [8K PNG / 高解像度PNG](https://github.com/svg-renaissance/svg-artworks/releases/download/earth-2027-v1.0/Earth_2027_8K.png)
+- [Complete Package / 作品一式ZIP](https://github.com/svg-renaissance/svg-artworks/releases/download/earth-2027-v1.0/Earth_2027_Complete.zip)
+- [Python Source Code / 制作プログラム](./Earth_2027.py)
+- [Source Package / ソース一式ZIP](./Earth_2027_Source.zip)
+
+## Making of / 制作工程
+
+- [Making-of Video / 制作工程動画（MOV）](./Earth_2027_MakingOf.mov)
+- [Video Source Code / 動画制作プログラム](./making_of.py)
+
+## Documentation / 制作資料
+
+- [Prompt / 制作指令書](./PROMPT.md)
+- [Evaluation / 作品評価書](./EVALUATION.md)
+- [Sources / 出典資料](./SOURCES.md)
+
+## Licenses / 利用許諾
+
+- [General license information / 総合利用案内](../../LICENSE.md)
+- [Artwork — CC BY 4.0 / 作品](../../LICENSE-ART.md)
+- [Source code — MIT License / 制作プログラム](../../LICENSE-CODE.txt)
+
+---
+
+[Return to the main gallery / 正面玄関へ戻る](../../README.md)
+
+**SVG Renaissance**
+
+Art through mathematics and programming.
+
+**Let's enjoy SVG!**
