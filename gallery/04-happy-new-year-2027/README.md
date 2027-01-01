@@ -1,6 +1,12 @@
-祝福の地球 ―― A Celebration of Earth
+# 祝福の地球 ―― A Celebration of Earth
 
-SVG RENAISSANCE　｜　HAPPY NEW YEAR 2027　｜　LOVE & PEACE
+**SVG RENAISSANCE | HAPPY NEW YEAR 2027 | LOVE & PEACE**
+
+![A Celebration of Earth](./Earth_2027_SNS.png)
+
+*SVG RENAISSANCE — Python & SVG*
+
+---
 
 黄金の菊と銀の柳の間に年号が浮かび、下方には夜明けを迎える地球がある
 
