@@ -47,6 +47,24 @@ Masterpiece Reconstruction Series No.001
 
 [Enter the gallery / 展示室へ](./gallery/03-hokusai/)
 
+---
+
+## 🎆 A Celebration of Earth
+
+### 祝福の地球
+
+**HAPPY NEW YEAR 2027 — LOVE & PEACE**
+
+![A Celebration of Earth](./gallery/04-happy-new-year-2027/Earth_2027_SNS.png)
+
+新しい年を迎える地球と、夜空を彩る祝福の花火。
+
+画像生成AI不使用。PythonとSVGによる作品です。
+
+Created with Python and SVG, without image-generation AI.
+
+[Enter the gallery / 展示室へ](./gallery/04-happy-new-year-2027/)
+
 ## Explore the Process / 制作過程を楽しむ
 
 Explore the original SVG artwork, Python source code, original creative prompt, and high-resolution viewing edition in each gallery where available.
